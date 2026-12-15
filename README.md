@@ -3,7 +3,7 @@
 > **Bahamut is the new home of the FINAL FANTASY XIV 1.23b development I am
 > working on moving forward.** If you'd like to participate as a developer or
 > tester, or try our hosted server, join our Discord:
-> <https://discord.gg/GUDC2pDNGD>
+> <https://discord.gg/eH7mw8JsAu>
 
 Decompilation of the FINAL FANTASY XIV 1.23b Windows client binaries
 (`ffxivgame.exe`, `ffxivboot.exe`, `ffxivlogin.exe`,
